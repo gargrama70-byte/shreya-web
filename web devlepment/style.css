@@ -1,0 +1,226 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    color: blue;
+}
+
+#navbar{
+    height: 60px;
+    background-color: black;
+}
+
+button{
+    color: white;
+    background-color: orange;
+}
+#logo{
+    color:orange;
+    font-size: 25px;
+}
+
+a{
+    margin-right: 200px;
+}
+footer{
+    text-align: center;
+}
+.footer-buttom{
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.contentbox{
+    height: 100px;
+    width: 100px;
+    border: 2px;
+    
+}
+
+ /* div{ 
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+    display:inline-block ;
+} */
+
+/* #box1{
+    background-color: rgba(0, 0, 255,0.5)
+}
+
+#box2{
+    background-color: rgba(0, 0, 255,0.75)
+}
+
+#box3{
+    background-color: rgba(0, 0, 255,1)
+}
+
+    
+      p{
+        text-align: center;
+     }
+     h1{
+        text-decoration: red  wavy underline;
+     }
+     #one{
+        font-family: arial;
+     }
+     #two{
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     }  */
+
+     /* div{
+        width: 100px;
+        height: 100px;
+        color: black;
+     } */
+     
+       
+     
+
+
+     /* * {
+    margin: 0;
+    padding: 0;
+    /* color: white; */
+/* ===== Base ===== */
+:root{
+  --amz-bg:#131921;
+  --amz-sub:#232f3e;
+  --amz-yellow:#febd69;
+  --amz-orange:#f3a847;
+  --text:#fff;
+  --muted:#ddd;
+  --card:#fff;
+  --ink:#111;
+  --border:#e6e6e6;
+  --maxw: 1480px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:#eaeded;color:#111}
+a{color:inherit;text-decoration:none}
+
+/* ===== Containers ===== */
+.container{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+
+/* ===== Top Nav ===== */
+.topnav{background:var(--amz-bg);color:var(--text);position:sticky;top:0;z-index:30}
+.topnav-row{display:grid;grid-template-columns:auto 140px 1fr 52px 170px 110px 60px;gap:.75rem;align-items:center;padding:.6rem 0}
+.brand-amz{font-weight:800;letter-spacing:.3px;font-size:1.35rem}
+.brand-amz .n{color:#f90}
+.brand-amz .dot{color:#9cc}
+.deliver .small,.account .small,.returns .small{font-size:.75rem;color:#ccc}
+.bold{font-weight:700}
+.search{display:grid;grid-template-columns:120px 1fr 52px}
+.search .cat{border:1px solid #555;background:#e6e6e6;padding:.55rem;border-radius:4px 0 0 4px}
+.search input{border:0;padding:.65rem .8rem;outline:none}
+.search-btn{border:0;border-radius:0 4px 4px 0;background:var(--amz-yellow);cursor:pointer;font-weight:700}
+.lang{border:1px solid #445;padding:.45rem .5rem;border-radius:4px;text-align:center}
+.cart{display:flex;align-items:center;gap:.25rem;font-weight:700}
+.cart .count{background:#f08804;color:#000;padding:.1rem .35rem;border-radius:8px}
+
+.subnav{background:var(--amz-sub);color:#fff;font-size:.95rem}
+.subnav-row{display:flex;gap:1rem;align-items:center;padding:.45rem 0;white-space:nowrap;overflow:auto}
+.subnav a{opacity:.95}
+.hamburger{background:transparent;border:1px solid #3a4553;color:#fff;padding:.35rem .6rem;border-radius:4px;cursor:pointer}
+
+/* ===== Hero ===== */
+.hero{position:relative}
+.hero-bg{width:100%;height:42vw;max-height:520px;object-fit:cover;display:block;filter:brightness(.85)}
+.hero-msg{position:absolute;left:50%;transform:translateX(-50%);bottom:10%;background:#fff;color:#000;padding:.9rem 1.2rem;border-radius:4px;box-shadow:0 4px 18px rgba(0,0,0,.2);font-size:.95rem}
+
+/* ===== Cards ===== */
+.cards{display:grid;grid-template-columns:repeat(4, 1fr);gap:1rem;margin-top:-120px}
+.card{background:var(--card);padding:1rem;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.06);min-height:420px;display:flex;flex-direction:column}
+.card h3{margin:.2rem 0 1rem}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1rem}
+.card img{width:100%;height:120px;object-fit:cover;border-radius:6px;border:1px solid var(--border)}
+.cta{color:#007185;font-weight:700;margin-top:auto}
+.cta:hover{text-decoration:underline}
+
+/* ===== Deals Row ===== */
+.deals{margin:1.5rem 0 2rem}
+.deals h3{margin-bottom:.6rem}
+.deal-row{display:grid;grid-auto-flow:column;grid-auto-columns:200px;gap:1rem;overflow:auto;padding-bottom:.5rem}
+.deal{background:#fff;border:1px solid var(--border);border-radius:6px;padding:.6rem;display:block}
+.deal img{width:100%;height:150px;object-fit:cover;border-radius:4px;margin-bottom:.4rem}
+.badge{display:inline-block;background:#cc0c39;color:#fff;font-weight:700;font-size:.8rem;padding:.15rem .4rem;border-radius:3px;margin-bottom:.3rem}
+.name{font-size:.9rem;margin:.15rem 0 .25rem}
+.price{font-weight:800}
+.price s{color:#777;font-weight:400}
+
+/* ===== Footer ===== */
+.footer{background:#131a22;color:#ddd;margin-top:1rem}
+.back{display:block;text-align:center;background:#37475a;color:#fff;padding:.8rem 0}
+.foot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;padding:2.2rem 0}
+.footer h4{color:#fff;margin:0 0 .8rem}
+.footer a{display:block;color:#ddd;margin:.25rem 0;font-size:.95rem}
+.legal{text-align:center;padding:1rem 0;border-top:1px solid #263240;font-size:.9rem}
+
+/* ===== Responsive ===== */
+@media (max-width: 1100px){
+  .topnav-row{grid-template-columns:auto 110px 1fr 48px 160px 100px 52px}
+  .cards{grid-template-columns:repeat(2, 1fr)}
+}
+@media (max-width: 740px){
+  .topnav-row{
+    grid-template-columns:auto 1fr 52px 60px;
+    grid-template-areas:
+      "brand search search search"
+      "deliver deliver lang cart";
+  }
+  .brand{grid-area:brand}
+  .search{grid-area:search}
+  .deliver{grid-area:deliver}
+  .lang{grid-area:lang}
+  .cart{grid-area:cart}
+  .account,.returns{display:none}
+  .hero-bg{height:56vw;max-height:none}
+  .cards{grid-template-columns:1fr;margin-top:0}
+  .hero-msg{left:1rem;right:1rem;transform:none}
+  .subnav-row{gap:.6rem}
+}
+
+/* #nav-bar{
+    height: 60px;
+    background-color: pink;
+}
+
+#logo {
+    color: yellow;
+    font-size: 25px;
+}
+
+button {
+    background-color: blue;
+}
+
+a {
+    margin-right: 200px;
+}
+
+.contentbox {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}
+
+.box1 {
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+
+.box2 {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+}
+
+.box3 {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+} */ 
